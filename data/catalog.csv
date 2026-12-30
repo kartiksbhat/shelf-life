@@ -1,0 +1,143 @@
+kind,id,title,detail,year,borrower,due
+Book,B0001,The Monsoon Station,Uday Pandey,2010,,
+Book,B0002,The Monsoon Station,Uday Pandey,2010,,
+Book,B0003,Everyday Public Speaking,Madhu Dutta,1998,M042,2026-12-27
+Book,B0004,Everyday C++,Rohan Sharma,2024,M042,2026-12-17
+Book,B0005,The Hidden Lighthouse,Sanjay Bhatt,2007,,
+Book,B0006,The Lantern Ferry,Deepa Kulkarni,2011,,
+Book,B0007,"Silver, Ink and Stone",Divya Naidu,2008,,
+Book,B0008,The Silver Courtyard,Madhu Kulkarni,2001,,
+Book,B0009,The Silver Courtyard,Madhu Kulkarni,2001,,
+Book,B0010,Everyday Pharmacology,Sachin Khan,2025,M030,2026-12-07
+Book,B0011,Letters of Majuli,Asha Fernandes,2007,,
+Book,B0012,Compasses of the Western Ghats,Tanvi Bhatt,1994,M019,2026-12-15
+Book,B0013,A Lighthouse for Meera,Tenzin Kapoor,2002,M006,2026-12-17
+Book,B0014,Everyday Python,Bhavna Acharya,1997,,
+Book,B0015,Notes on Public Speaking,Akash Menon,2006,,
+Book,B0016,Notes on Public Speaking,Akash Menon,2006,,
+Book,B0017,The Quiet Garden,Imran Singh,2016,,
+Book,B0018,Data Structures for Beginners,Imran Pandey,2002,M008,2026-12-27
+Book,B0019,The Hidden Bookshop,Isha Kapoor,2018,M037,2026-12-08
+Book,B0020,"Salt, Thread and Clay",Kiran Naidu,2005,,
+Book,B0021,"Thread, Silver and Clay",Ananya Patel,2019,,
+Book,B0022,Drawing for Beginners,Arjun Dutta,1998,,
+Book,B0023,Drawing for Beginners,Arjun Dutta,1998,M052,2026-12-16
+Book,B0024,Notes on Accounting,Kabir Agarwal,1996,,
+Book,B0025,Everyday Economics,Devika Agarwal,2019,,
+Book,B0026,Notes on Botany,Ramya Menon,2006,,
+Book,B0027,Notes on Botany,Ramya Menon,2006,,
+Book,B0028,Web Design for Beginners,Tanvi Bhatt,2013,,
+Book,B0029,Lighthouses of Ladakh,Aarav Joshi,2008,,
+Book,B0030,The Hidden Ledger,Riya Das,2006,,
+Book,B0031,Clinical Research for Beginners,Isha Qureshi,2022,M023,2026-12-17
+Book,B0032,Ferries of Shillong,Farah Patel,2008,,
+Book,B0033,Markets of Hampi,Aarav Kapoor,2004,M016,2026-12-23
+Book,B0034,Python for Beginners,Sara Acharya,2020,,
+Book,B0035,The Salt River,Geeta Yadav,1999,,
+Book,B0036,The Salt River,Geeta Yadav,1999,M021,2026-12-28
+Book,B0037,The Midnight Market,Shreya Verma,2001,,
+Book,B0038,Notes on Microbiology,Farah Kapoor,2002,,
+Book,B0039,Everyday Botany,Bhavna Pillai,1997,M011,2026-12-20
+Book,B0040,The Little Station,Harish Shetty,2026,,
+Book,B0041,The Restless Courtyard,Rekha Fernandes,2026,M017,2026-12-22
+Book,B0042,Everyday Organic Chemistry,Kiran Menon,2017,,
+Book,B0043,"Smoke, Ink and Silver",Nisha Hegde,2006,,
+Book,B0044,The Hidden Bridge,Sachin Nair,2007,,
+Book,B0045,Bridges of Konkan,Anjali Jain,2021,,
+Book,B0046,"Rain, Clay and Ink",Lakshmi Joshi,2011,,
+Book,B0047,"Rain, Clay and Ink",Lakshmi Joshi,2011,,
+Book,B0048,Notes on Pharmacology,Aditi Hegde,2017,,
+Book,B0049,Harbours of Chettinad,Kabir Fernandes,2013,,
+Book,B0050,Harbours of Chettinad,Kabir Fernandes,2013,,
+Book,B0051,Ferries of Ladakh,Gurpreet Hegde,1999,M049,2026-12-24
+Book,B0052,Notes on Linear Algebra,Meera Verma,1996,M018,2026-12-26
+Book,B0053,The Borrowed Lighthouse,Akash Mathew,2016,,
+Book,B0054,Pharmacology for Beginners,Kabir Joshi,2021,,
+Book,B0055,The Lantern Station,Nisha Agarwal,2022,M048,2026-12-16
+Book,B0056,Everyday Data Structures,Manish Hegde,2023,,
+Book,B0057,The Midnight Harbour,Omkar Das,2020,M016,2026-12-03
+Book,B0058,Economics for Beginners,Omkar Reddy,2026,M015,2026-12-13
+Book,B0059,Organic Chemistry for Beginners,Harish Shetty,2021,,
+Book,B0060,"Rain, Thread and Silver",Riya Agarwal,2001,,
+Book,B0061,Compasses of Chettinad,Farah Das,2000,M051,2026-12-19
+Book,B0062,Notes on C++,Imran Naidu,1995,,
+Book,B0063,Linear Algebra for Beginners,Suresh Fernandes,2012,M030,2026-12-03
+Book,B0064,Linear Algebra for Beginners,Suresh Fernandes,2012,,
+Book,B0065,The Midnight Tea Shop,Bhavna Jain,1999,,
+Book,B0066,"Thread, Smoke and Iron",Madhu Varghese,2013,,
+Book,B0067,"Ink, Smoke and Paper",Lakshmi Yadav,2005,,
+Book,B0068,Notes on Drawing,Sachin Naidu,2016,,
+Book,B0069,"Rice, Paper and Salt",Ishaan Mishra,2002,,
+Book,B0070,Notes on Clinical Research,Harish Sen,2019,M006,2026-12-17
+Book,B0071,Gardens of the Sundarbans,Asha Hegde,2017,M025,2026-12-28
+Book,B0072,"Iron, Salt and Rain",Aarav Khan,2013,,
+Book,B0073,The Lantern Letters,Kiran Desai,2024,,
+Book,B0074,The Borrowed Letters,Neha Bhutia,1997,,
+Book,B0075,The Winter Tea Shop,Gaurav Sharma,2001,M015,2026-12-19
+Book,B0076,Orchards of the Deccan,Joseph Pillai,2012,,
+Book,B0077,Notes on Economics,Shreya Bhutia,1998,,
+Book,B0078,Microbiology for Beginners,Divya Sinha,2009,,
+Book,B0079,"Clay, Saffron and Stone",Ananya Patel,2011,,
+Book,B0080,"Clay, Saffron and Stone",Ananya Patel,2011,M021,2026-12-18
+Book,B0081,Stations of the Sundarbans,Ishaan Kapoor,2015,M021,2026-12-23
+Book,B0082,C++ for Beginners,Divya Reddy,2019,,
+Book,B0083,Harbours of the Deccan,Kiran D'Souza,1998,,
+Book,B0084,Compasses of the Deccan,Bhavna Bhatt,2022,,
+Book,B0085,A Rooftop for Nandini,Devika Fernandes,2011,M029,2026-12-26
+Book,B0086,Orchards of the Sundarbans,Priya Gill,2015,,
+Book,B0087,The Monsoon Compass,Tara Saxena,2018,,
+Book,B0088,The Golden Bridge,Rahul Yadav,2012,,
+Book,B0089,Public Speaking for Beginners,Anjali Sinha,2004,,
+Book,B0090,Compasses of the Sundarbans,Bhavna Gupta,2025,,
+Book,B0091,Everyday Microbiology,Asha Joshi,1998,,
+Book,B0092,Everyday Microbiology,Asha Joshi,1998,M001,2026-12-08
+Book,B0093,The Little Rooftop,Suresh Chopra,2023,M016,2026-12-18
+Book,B0094,A Bookshop for Harish,Nikhil Mishra,2000,M051,2026-12-05
+Book,B0095,The Borrowed Ledger,Tenzin Gill,2023,,
+Book,B0096,Botany for Beginners,Anjali Menon,2005,,
+Book,B0097,The Restless Railway,Kiran Varghese,2022,M026,2026-12-03
+Book,B0098,Statistics for Beginners,Deepa Mishra,2019,,
+Book,B0099,Notes on Python,Rekha Saxena,2015,,
+Book,B0100,Lighthouses of Chettinad,Imran Ghosh,2005,,
+Book,B0101,Lighthouses of Konkan,Yash Kapoor,1994,M017,2026-12-13
+Book,B0102,"Saffron, Clay and Salt",Kabir Qureshi,2018,,
+Book,B0103,Harbours of the Western Ghats,Riya Menon,2013,,
+Book,B0104,Harbours of the Western Ghats,Riya Menon,2013,,
+Book,B0105,The Second Rooftop,Moumita Nair,1998,,
+Book,B0106,Railways of Old Kochi,Sara Joshi,2003,,
+Book,B0107,Everyday Accounting,Yash Sharma,2006,M002,2026-12-16
+Book,B0108,A Garden for Gurpreet,Vidya Mishra,2000,,
+Book,B0109,A Garden for Gurpreet,Vidya Mishra,2000,,
+Book,B0110,Everyday Web Design,Moumita Pillai,1996,,
+Book,B0111,Stations of Shillong,Yash Mishra,2013,M057,2026-12-09
+Book,B0112,Stations of Shillong,Yash Mishra,2013,,
+Journal,J0001,Campus Science Review,36,2025,,
+Journal,J0002,Campus Science Review,37,2025,,
+Journal,J0003,Campus Science Review,38,2026,,
+Journal,J0004,Campus Science Review,39,2026,,
+Journal,J0005,Campus Science Review,40,2026,M049,2026-12-04
+Journal,J0006,Monthly Chemistry Notes,38,2025,,
+Journal,J0007,Monthly Chemistry Notes,39,2025,,
+Journal,J0008,Monthly Chemistry Notes,40,2026,,
+Journal,J0009,Monthly Chemistry Notes,41,2026,M012,2026-12-08
+Journal,J0010,Monthly Chemistry Notes,42,2026,,
+Journal,J0011,Field Botany Quarterly,54,2025,M056,2026-12-03
+Journal,J0012,Field Botany Quarterly,55,2025,,
+Journal,J0013,Field Botany Quarterly,56,2026,,
+Journal,J0014,Field Botany Quarterly,57,2026,,
+Journal,J0015,Field Botany Quarterly,58,2026,,
+Journal,J0016,Young Coders Digest,41,2025,,
+Journal,J0017,Young Coders Digest,42,2025,,
+Journal,J0018,Young Coders Digest,43,2026,,
+Journal,J0019,Young Coders Digest,44,2026,,
+Journal,J0020,Young Coders Digest,45,2026,M039,2026-12-20
+Journal,J0021,Rural Health Bulletin,45,2025,,
+Journal,J0022,Rural Health Bulletin,46,2025,,
+Journal,J0023,Rural Health Bulletin,47,2026,,
+Journal,J0024,Rural Health Bulletin,48,2026,,
+Journal,J0025,Rural Health Bulletin,49,2026,,
+Journal,J0026,Lab and Bench,40,2025,M019,2026-12-08
+Journal,J0027,Lab and Bench,41,2025,,
+Journal,J0028,Lab and Bench,42,2026,,
+Journal,J0029,Lab and Bench,43,2026,,
+Journal,J0030,Lab and Bench,44,2026,,
